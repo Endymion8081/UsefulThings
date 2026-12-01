@@ -1,12 +1,12 @@
 <div align=center>
 
 # Research Tools
-<p><img alt="Research Tools" src="https://img.shields.io/badge/ART-Research Tools-4beec5"/>
+<p><img alt="Research Tools" src="https://img.shields.io/badge/RT-Research%20Tools-4beec5"/>
 </p>
 
-<img src="assets/ART.svg" width="100px" height="100px"/>
+<img src="assets/RT.svg" alt="RT" width="100px" height="100px"/>
 
-A.R.T.，科研也可以是一种艺术。
+RT，科研也可以是一种艺术。
 
 </div>
 
